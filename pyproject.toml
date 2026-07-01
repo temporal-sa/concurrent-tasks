@@ -1,0 +1,12 @@
+[project]
+name = "concurrent"
+version = "0.1.0"
+description = "Temporal workflow that runs tasks with a bounded concurrency (sliding window) using an asyncio.Semaphore"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "temporalio>=1.7",
+]
+
+[tool.uv]
+package = false
